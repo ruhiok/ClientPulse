@@ -1,6 +1,6 @@
 # ClientPulse
 
-[![Build](https://github.com/ruhioki/ClientPulse/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/ruhioki/ClientPulse/actions/workflows/build.yml)
+[![Build](https://github.com/ruhiok/ClientPulse/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/ruhiok/ClientPulse/actions/workflows/build.yml)
 
 ClientPulse is under active development. CI builds the configured Minecraft targets independently and stores successful JAR outputs as short-lived workflow artifacts. A green workflow means the configured automated build passed; it does not by itself prove that every target has been manually tested in-game.
 
@@ -74,7 +74,7 @@ The modern Fabric target stores settings in `config/clientpulse.json`. Forge tar
 ```text
 clientpulse-core/              # Version-independent animations, modules and settings; Java 8 bytecode
 src/
-├── client/java/com/ruhioki/clientpulse/
+├── client/java/com/ruhiok/clientpulse/
 │   ├── config/             # Persisted feature settings
 │   ├── hud/                # Optional client HUD diagnostics
 │   ├── screen/             # Searchable client settings screen
@@ -88,7 +88,7 @@ versions/
 
 ## CI and release artifacts
 
-Every push and pull request targeting `main` runs the configured modern Fabric, Forge 1.7.10, and Forge 1.8.9 build jobs. Successful JARs are uploaded as GitHub Actions artifacts and retained for 14 days. Open the [latest workflow runs](https://github.com/ruhioki/ClientPulse/actions/workflows/build.yml) and select a successful run to download its artifacts.
+Every push and pull request targeting `main` runs the configured modern Fabric, Forge 1.7.10, and Forge 1.8.9 build jobs. Successful JARs are uploaded as GitHub Actions artifacts and retained for 14 days. Open the [latest workflow runs](https://github.com/ruhiok/ClientPulse/actions/workflows/build.yml) and select a successful run to download its artifacts.
 
 These are CI artifacts, not signed public releases. Before distributing a build, verify the relevant Minecraft version in-game and review the applicable mod and third-party licenses.
 
