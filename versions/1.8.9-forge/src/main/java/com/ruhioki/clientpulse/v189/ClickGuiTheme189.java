@@ -16,19 +16,19 @@ public final class ClickGuiTheme189 {
     }
 
     public int panel() {
-        return "Midnight".equals(theme()) ? 0xF10C101B : 0xF0121724;
+        return "Midnight".equals(theme()) ? 0xF10D1117 : 0xF0121724;
     }
 
     public int sidebar() {
-        return "Midnight".equals(theme()) ? 0xF2090C14 : 0xF51A2232;
+        return "Midnight".equals(theme()) ? 0xF20D1117 : 0xF51A2232;
     }
 
     public int card() {
-        return "Blue".equals(theme()) ? 0xF0182434 : 0xF0202735;
+        return "Blue".equals(theme()) ? 0xF0172235 : 0xF0202735;
     }
 
     public int cardHover() {
-        return "Blue".equals(theme()) ? 0xF0243853 : 0xF02D3545;
+        return "Blue".equals(theme()) ? 0xF0233D60 : 0xF02D3545;
     }
 
     public int muted() {
@@ -45,16 +45,16 @@ public final class ClickGuiTheme189 {
             return ColorAnimation.rainbow(System.currentTimeMillis(), 0.08f, 0.82f, 1.0f);
         }
         if (!interfaceModule().enabled()) {
-            return 0xFF6CAEFF;
+            return 0xFF58A6FF;
         }
         if ("Midnight".equals(theme)) {
-            return 0xFF9B8CFF;
+            return 0xFFA78BFA;
         }
         if ("Blue".equals(theme)) {
-            return 0xFF51B9FF;
+            return 0xFF58A6FF;
         }
         if ("Violet".equals(theme)) {
-            return 0xFFB083FF;
+            return 0xFF79C0FF;
         }
         return color("accent").rgb();
     }
