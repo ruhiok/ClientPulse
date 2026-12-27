@@ -16,9 +16,9 @@ import com.ruhioki.clientpulse.core.feature.FeatureCategory;
 import com.ruhioki.clientpulse.core.feature.FeatureRegistry;
 
 public final class ClientPulseScreen extends Screen {
-    private static final int PANEL_COLOR = 0xE5101628;
-    private static final int MUTED_COLOR = 0xFF9BAAC5;
-    private static final int ACCENT_COLOR = 0xFF74B7FF;
+    private static final int PANEL_COLOR = 0xE50D1117;
+    private static final int MUTED_COLOR = 0xFF9AA9BC;
+    private static final int ACCENT_COLOR = 0xFF58A6FF;
 
     private final Screen parent;
     private final FeatureRegistry features;
